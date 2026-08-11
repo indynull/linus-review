@@ -1,0 +1,6 @@
+# Large local artifacts — regenerate with scripts/ingest.py
+lore/
+*.git/
+corpus.sqlite3
+corpus.sqlite3-*
+*.jsonl

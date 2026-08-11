@@ -1,0 +1,8 @@
+{
+  "name": "linus-review",
+  "description": "Maintainer-style code review using technical standards from Linus Torvalds' public kernel reviews.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": ["review", "code-review", "linus", "kernel"],
+  "skills": "./skills"
+}

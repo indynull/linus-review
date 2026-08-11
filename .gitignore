@@ -1,0 +1,18 @@
+# Local lore clones and generated corpus
+skills/linus-review/data/lore/
+skills/linus-review/data/corpus.sqlite3
+skills/linus-review/data/corpus.sqlite3-*
+*.jsonl
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.benchmarks/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+*.egg-info/
