@@ -14,35 +14,35 @@ gives the agent analogous technical arguments.
 Any harness that speaks Agent Skills:
 
 ```bash
-npx skills add alisaifee/linus-review -g
+npx skills add indynull/linus-review -g
 ```
 
 Or install into one agent:
 
 ```bash
-npx skills add alisaifee/linus-review -g -a claude-code
-npx skills add alisaifee/linus-review -g -a cursor
-npx skills add alisaifee/linus-review -g -a codex
+npx skills add indynull/linus-review -g -a claude-code
+npx skills add indynull/linus-review -g -a cursor
+npx skills add indynull/linus-review -g -a codex
 ```
 
 Claude Code plugin:
 
 ```
-/plugin marketplace add alisaifee/linus-review
+/plugin marketplace add indynull/linus-review
 /plugin install linus-review
 ```
 
 Grok:
 
 ```bash
-grok plugin marketplace add alisaifee/linus-review
+grok plugin marketplace add indynull/linus-review
 grok plugin install linus-review --trust
 ```
 
 Copy the skill directory by hand into the harness skills folder:
 
 ```bash
-git clone https://github.com/alisaifee/linus-review.git
+git clone https://github.com/indynull/linus-review.git
 cp -r linus-review/skills/linus-review ~/.claude/skills/
 # also: ~/.grok/skills/  ~/.agents/skills/  ~/.cursor/skills/
 ```
